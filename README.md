@@ -26,7 +26,7 @@ Lean 4.36.0, Mathlib v4.36.0.
 | `verify/` | lists of axioms, and the check with a second kernel |
 | `gen/`, `gen3/`, `gen4/`, `gen5/` | Python programs that wrote the generated Lean files and, except for the certificates in `certificates/`, also found the certificates |
 | `certificates/` | certificate files of the preprint that `gen/` and `gen3/` read |
-| `papers/` | the preprint divided into four papers (PDF files; preprints, not peer-reviewed) |
+| `papers/` | the preprint divided into four papers (PDF files; preprints, not peer-reviewed), and the programs of paper III |
 
 To know what is proved it is enough to read the definitions and statements. `PowersFive` also uses the definitions of `Powers`.
 
@@ -40,7 +40,11 @@ To know what is proved it is enough to read the definitions and statements. `Pow
 ## Theorems
 
 The second column gives the numbers in version 3 of the preprint. The third column gives the numbers in the four papers I to IV
-in the folder `papers/`, into which the preprint is divided; the comments in the Lean files use these numbers. A dash means that the statement is not in version 3.
+in the folder `papers/`, into which the preprint is divided. A dash means that the statement is not in version 3.
+
+The comments in the Lean files also use the numbers of papers I to IV. For paper III they refer to the version before its Sections 7 and 8 were revised:
+Lemma 8.12, Theorem 8.13, Corollary 8.14, Proposition 8.15 and Corollary 8.16 in the comments are now Lemma 8.10, Theorem 8.11, Corollary 8.12,
+Proposition 8.13 and Corollary 8.14, and (7.1) is now the case p = 1 of Theorem 7.1. The table below has the new numbers.
 
 ### 5-graphs, p = 1: `Turan5`
 
@@ -80,11 +84,11 @@ in the folder `papers/`, into which the preprint is divided; the comments in the
 | `final_count` | – | Remark 4.4 |
 | `final_notOptimalLinear` | Theorem 9.1, Proposition 9.3 | Theorem 5.1, Proposition 5.3 |
 | `final_hinge`, `final_convexFour`, `final_powersFour` | Proposition 10.1, Theorem 10.2 | Proposition 6.1, Theorem 6.2 |
-| `final_edgeDensity` | (11.1), the density theorem of Füredi, Mubayi and Pikhurko, with a short direct proof | (7.1) |
-| `final_splitFour`, `final_lam_gt` | Lemma 21.2; that α_p is analytic with positive derivative for p > 1 is not in version 3 | Lemmas 8.2 and 8.12 |
+| `final_edgeDensity` | (11.1), the density theorem of Füredi, Mubayi and Pikhurko, with a short direct proof | Theorem 7.1 for p = 1 |
+| `final_splitFour`, `final_lam_gt` | Lemma 21.2; that α_p is analytic with positive derivative for p > 1 is not in version 3 | Lemmas 8.2 and 8.10 |
 | `final_localFour`, `final_stableFour`, `final_stableLinear` | Theorems 21.3 and 21.6 | Theorems 8.3 and 8.6 |
-| `final_sizes`, `final_sizes_consecutive`, `final_uniqueFour` | – | Theorem 8.13, Corollary 8.14 |
-| `final_squaresOdd`, `final_squaresFour` | Proposition 16.2, exact value for p = 2 in Theorem 16.1 | Proposition 8.15, Corollary 8.16 |
+| `final_sizes`, `final_sizes_consecutive`, `final_uniqueFour` | – | Theorem 8.11, Corollary 8.12 |
+| `final_squaresOdd`, `final_squaresFour` | Proposition 16.2, exact value for p = 2 in Theorem 16.1 | Proposition 8.13, Corollary 8.14 |
 
 ### 5-graphs, all p ≥ 1: `PowersFive`
 
@@ -107,7 +111,8 @@ In Lean `F 5 p` is F_{5,p} and `lam 5 p` is λ_{5,p}. The comments also use F_p 
 The main differences are:
 
 - 4-graphs, 1 ≤ p ≤ 3.89 and n/2 ≤ D ≤ 0.722 n, where D is the largest codegree (`Powers.rangeFour`): the box certificates of Section 11 are replaced by an
-  argument with equal contributions over a neighbourhood and small polynomial certificates.
+  argument with equal contributions over a neighbourhood and small polynomial certificates. Paper III now contains this argument, with other rectangles;
+  for 1 ≤ p ≤ 1.6 the Lean proof uses other inequalities than paper III.
 - 5-graphs, 1 < p ≤ 5.11: the Lean proof uses equal contributions, a largest neighbourhood A and one or two selected 4-sets for all these p; for small and large |A|/n a weighted count of the edges is enough. The linear
   programming certificates belong to boxes of (p, |A|/n) and of the position of the neighbourhood of the selected 4-set. The preprint starts from a largest
   neighbourhood only for p ≥ 1.58, with other certificates; for p < 1.58 it starts from an independent set of maximum weight.
