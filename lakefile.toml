@@ -1,0 +1,26 @@
+name = "Turan5"
+version = "0.1.0"
+defaultTargets = ["Turan5", "Three", "Powers", "PowersFive"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+autoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Turan5"
+
+[[lean_lib]]
+name = "Three"
+
+[[lean_lib]]
+name = "Powers"
+
+[[lean_lib]]
+name = "PowersFive"

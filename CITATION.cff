@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it together with the preprint."
+title: "Turán problems for hypergraphs with independent neighbourhoods in Lean 4"
+type: software
+version: "1.0"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/T0nyN1/turan-independent-neighbourhoods-lean"
+doi: "10.5281/zenodo.25695226"
+authors:
+  - family-names: Ni
+    given-names: Yi
+    affiliation: "Carnegie Mellon University"
+    orcid: "https://orcid.org/0009-0005-1664-6011"
+references:
+  - type: article
+    title: "Codegree powers in hypergraphs with independent neighbourhoods"
+    authors:
+      - family-names: Ni
+        given-names: Yi
+    version: "3"
+    year: 2026
+    doi: "10.5281/zenodo.25667475"
