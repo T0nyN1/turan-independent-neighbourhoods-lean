@@ -26,6 +26,7 @@ Lean 4.36.0, Mathlib v4.36.0.
 | `verify/` | lists of axioms, and the check with a second kernel |
 | `gen/`, `gen3/`, `gen4/`, `gen5/` | Python programs that wrote the generated Lean files and, except for the certificates in `certificates/`, also found the certificates |
 | `certificates/` | certificate files of the preprint that `gen/` and `gen3/` read |
+| `papers/` | the preprint divided into four papers (PDF files; preprints, not peer-reviewed) |
 
 To know what is proved it is enough to read the definitions and statements. `PowersFive` also uses the definitions of `Powers`.
 
@@ -38,8 +39,8 @@ To know what is proved it is enough to read the definitions and statements. `Pow
 
 ## Theorems
 
-The second column gives the numbers in version 3 of the preprint. The third column gives the numbers in a later version, not yet published, in which the preprint is divided into
-four papers I to IV; the comments in the Lean files use these numbers. A dash means that the statement is not in version 3.
+The second column gives the numbers in version 3 of the preprint. The third column gives the numbers in the four papers I to IV
+in the folder `papers/`, into which the preprint is divided; the comments in the Lean files use these numbers. A dash means that the statement is not in version 3.
 
 ### 5-graphs, p = 1: `Turan5`
 
@@ -110,6 +111,10 @@ The main differences are:
 - 5-graphs, 1 < p ≤ 5.11: the Lean proof uses equal contributions, a largest neighbourhood A and one or two selected 4-sets for all these p; for small and large |A|/n a weighted count of the edges is enough. The linear
   programming certificates belong to boxes of (p, |A|/n) and of the position of the neighbourhood of the selected 4-set. The preprint starts from a largest
   neighbourhood only for p ≥ 1.58, with other certificates; for p < 1.58 it starts from an independent set of maximum weight.
+- In both ranges stability is proved from the same new bounds.
+- k-graphs, p₀(k) ≥ k/6 for k ≥ 13 (Theorem 9.1): other constructions, listed in `Powers/Threshold.lean`.
+- 4-graphs, convex functions (Theorem 10.2): another polynomial inequality, without subdivision (`Powers/Hinge/Poly.lean`).
+- Theorem 7.3 (ii): the same method with other boxes (`Powers/Adm/Cert.lean`).
 - 3-graphs and 4-graphs: the density theorems `Three.density` and `Powers.final_edgeDensity` are quoted in the preprint and proved here.
 
 For the second item `PowersFive/Dual/Defs.lean` has the conditions, `Dual/Sound.lean` the proof that they suffice, and `PowersFive.rangeFive` joins the ranges:
@@ -165,8 +170,9 @@ The author used Claude (Anthropic) and ChatGPT and Codex (OpenAI) to assist with
 
 ## Citation
 
-This version is archived at https://doi.org/10.5281/zenodo.25695226. Please cite it together with the preprint; see `CITATION.cff`.
+Version 1.0 is archived at https://doi.org/10.5281/zenodo.25695226. The folder `papers/` was added later. Please cite version 1.0 together with the preprint; see `CITATION.cff`.
 
 ## Licence
 
 The Lean files, the programs and their data files are under the MIT licence. The files in `certificates/` are under CC BY 4.0, as in the preprint.
+The papers in `papers/` are not covered by these licences; all rights are reserved.
