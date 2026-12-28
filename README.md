@@ -26,7 +26,7 @@ Lean 4.36.0, Mathlib v4.36.0.
 | `verify/` | lists of axioms, and the check with a second kernel |
 | `gen/`, `gen3/`, `gen4/`, `gen5/` | Python programs that wrote the generated Lean files and, except for the certificates in `certificates/`, also found the certificates |
 | `certificates/` | certificate files of the preprint that `gen/` and `gen3/` read |
-| `papers/` | the preprint divided into four papers (PDF files; preprints, not peer-reviewed), and the programs of paper III |
+| `papers/` | the four papers that developed from the preprint (PDF files; preprints, not peer-reviewed), and the programs of paper III |
 
 To know what is proved it is enough to read the definitions and statements. `PowersFive` also uses the definitions of `Powers`.
 
@@ -40,7 +40,7 @@ To know what is proved it is enough to read the definitions and statements. `Pow
 ## Theorems
 
 The second column gives the numbers in version 3 of the preprint. The third column gives the numbers in the four papers I to IV
-in the folder `papers/`, into which the preprint is divided. A dash means that the statement is not in version 3.
+in the folder `papers/`, which developed from the preprint. A dash means that the statement is not in version 3.
 
 The comments in the Lean files also use the numbers of papers I to IV. For paper III they refer to the version before its Sections 7 and 8 were revised:
 Lemma 8.12, Theorem 8.13, Corollary 8.14, Proposition 8.15 and Corollary 8.16 in the comments are now Lemma 8.10, Theorem 8.11, Corollary 8.12,
@@ -175,9 +175,9 @@ The author used Claude (Anthropic) and ChatGPT and Codex (OpenAI) to assist with
 
 ## Citation
 
-Version 1.0 is archived at https://doi.org/10.5281/zenodo.25695226. The folder `papers/` was added later. Please cite version 1.0 together with the preprint; see `CITATION.cff`.
+Version 1.0 is archived at https://doi.org/10.5281/zenodo.25695226. The folder `papers/` was added later; the papers, with their programs and certificates, are archived at https://doi.org/10.5281/zenodo.25704356. Please cite version 1.0 together with the preprint; see `CITATION.cff`.
 
 ## Licence
 
 The Lean files, the programs and their data files are under the MIT licence. The files in `certificates/` are under CC BY 4.0, as in the preprint.
-The papers in `papers/` are not covered by these licences; all rights are reserved.
+The papers in `papers/` are not covered by these licences; they are licensed under CC BY-NC-ND 4.0.

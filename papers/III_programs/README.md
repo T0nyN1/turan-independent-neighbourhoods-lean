@@ -1,4 +1,4 @@
-# Ancillary files for "Powers of codegrees in hypergraphs with independent neighbourhoods" (Yi Ni)
+# Ancillary files for "Powers of codegrees in hypergraphs with independent neighbourhoods" (Yi Ni, Yuhao Guo and Shuang Liang)
 
 This directory contains the programs for the computer-assisted parts of the paper.
 
